@@ -1,70 +1,47 @@
-<h1 align="center">Hi 👋, I'm David</h1>
-<h3 align="center">A data analytics enthusiast Welcome to my GitHub.</h3>
-<img src="Landscape.jpeg" alt="drawing" width="500"/>
+# David Delhaye
 
-## Who am i ? 
- My name is David,  I'm a Data guy loving to solve problems about modelisation and data processing.
-I am currently working at [Franprix](https://www.welcometothejungle.com/fr/companies/franprix) as a Senior Analytic Engineer/ DataOps.
-I daily use Python, Snowflake and AzureDevops.
+**Data Engineer · Cloud Data Platforms · Analytics Engineering**
 
-## My hobbies 
-In my free time, I like playing badminton, playing video games, and cooking.
+[LinkedIn](https://www.linkedin.com/in/d-delhaye/) · [Portfolio repository](https://github.com/Daviddlhy/Portfolio) · [Anthropic credential](https://www.credly.com/badges/972db8c7-77d9-44b8-a7f9-6a7a6e23cdcb/linked_in_profile)
 
+---
 
-## What am I learning ? 
-I love extract, transform data from anywhere  so i am currently learning: 
-- Microsoft Azure
-- Kubernetes
+## About me
 
-## My social networks: 
-<a href="https://www.linkedin.com/in/d-delhaye/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="d-delhaye" height="30" width="40" /></a>
+I'm a Data Engineering Consultant at **Klee Conseil & Intégration**, based in the Paris region, France. I design and develop data pipelines, with a focus on reliable, maintainable and scalable cloud data platforms.
 
-## Languages and Tools
-<p align="left"> <a href="https://www.r-project.org/" target="_blank"> <img src="https://www.r-project.org/Rlogo.png" alt="c" width="40" height="40"/> </a> 
-<a href="https://ggplot2.tidyverse.org/" target="_blank"> <img src="https://ggplot2.tidyverse.org/logo.png" alt="Ggplot2" width="40" height="40"/> </a>
-<a href="https://github.com/Rdatatable/data.table" target="_blank"> <img src="https://raw.githubusercontent.com/Rdatatable/data.table/master/.graphics/logo.png" alt="Data.table" width="40" height="40"/> </a>
-<a href="https://spark.rstudio.com/" target="_blank"> <img src="https://artwork.lfaidata.foundation/projects/sparklyr/color/sparklyr-color.png" alt="Sparklyr" width="40" height="40"/> </a>
-<a href="https://shiny.rstudio.com/" target="_blank"> <img src="https://github.com/rstudio/shiny/blob/main/man/figures/logo.png?raw=true" alt="RShiny" width="40" height="40"/> </a>
+My background spans data science, business intelligence and analytics engineering. I also mentor aspiring data engineers at **OpenClassrooms**.
 
-<a href="https://www.python.org/" target="_blank"> <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python" width="40" height="40"/> </a>
-<a href="https://pandas.pydata.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pandas_logo.svg" alt="Pandas" width="70" height="50"/> </a>
-<a href="https://numpy.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="Numpy" width="70" height="50"/> </a>
-<a href="https://scikit-learn.org/stable/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/langfr-1280px-Scikit_learn_logo_small.svg.png" alt="scikit" width="60" height="40"/> </a>
+## Technical focus
 
+| Area | Technologies and practices |
+| --- | --- |
+| Cloud data platforms | Snowflake · Microsoft Azure |
+| Data transformation & modelling | dbt · SQL · Python · PySpark |
+| Data engineering | ETL/ELT · Incremental processing · Medallion architecture · Data quality |
+| DataOps & deployment | Azure DevOps · GitHub Actions · Docker · Git |
+| Analytics & applications | Streamlit · Python |
+| AI & automation | Claude · LLM-assisted development |
 
+## Selected projects
 
+| Project | Focus |
+| --- | --- |
+| [Snowflake Analytics Engineering](https://github.com/Daviddlhy/snowflake_ada) | Automated data pipeline built with Snowpipe, Streams and Tasks; Bronze/Silver/Gold layers, data quality and role-based access control. |
+| [IRVE Analysis](https://github.com/Daviddlhy/IRVE_ANALYSIS) | Open-data ingestion for electric vehicle charging infrastructure, using Python and Azure Data Lake Storage; Docker and GitHub Actions CI/CD. |
+| [RiftLab AI](https://github.com/Daviddlhy/riftlab-ai) | Personal data engineering and GenAI project exploring League of Legends analytics with the Riot Games API, Azure, Snowflake, dbt and Streamlit. |
+| [Portfolio](https://github.com/Daviddlhy/Portfolio) | Personal website presenting my professional experience, technical skills and projects. |
 
+## Certifications & continuous learning
 
-<a href="https://about.gitlab.com/" target="_blank"> <img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/gitlab_original_logo_icon_146503.png" alt="Gitlab" width="40" height="40"/> </a> 
-<a href="https://github.com" target="_blank"> <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="Github" width="40" height="40"/> </a> 
-<a href="https://www.docker.com/" target="_blank"> <img src="https://www.docker.com/wp-content/uploads/2022/03/horizontal-logo-monochromatic-white.png" alt="Github" width="90" height="40"/> </a> 
+- **[Claude Certified Associate – Foundations](https://www.credly.com/badges/972db8c7-77d9-44b8-a7f9-6a7a6e23cdcb/linked_in_profile)** — Anthropic
+- Currently preparing for SnowPro Core and dbt Analytics Engineering certifications.
+- Exploring the application of generative AI to data engineering workflows.
 
+## Beyond data
 
-<a href="https://www.tableau.com/" target="_blank"> <img src="https://www.tableau.com/themes/custom/tableau_www/logo.png" alt="Tableau" width="150" height="40"/></a> </p>
+I enjoy photography, travelling, video editing and gaming.
 
+I use GitHub to share personal projects, document what I learn and explore new approaches to data engineering.
 
-
-
-
-
-
-
-
-
-
-
-
-<!--
-**Daviddlhy/Daviddlhy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact:
--->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/d-delhaye/)
