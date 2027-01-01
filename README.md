@@ -1,47 +1,45 @@
-# David Delhaye
+<h1 align="center">Hi, I'm David Delhaye</h1>
 
-**Data Engineer · Cloud Data Platforms · Analytics Engineering**
+<p align="center">
+  <strong>Data Engineer · Analytics Engineering · Cloud Data Platforms</strong>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/d-delhaye/) · [Portfolio repository](https://github.com/Daviddlhy/Portfolio) · [Anthropic credential](https://www.credly.com/badges/972db8c7-77d9-44b8-a7f9-6a7a6e23cdcb/linked_in_profile)
+<p align="center">
+  <img src="./Landscape.jpeg" alt="Landscape photography" width="600" />
+</p>
 
----
+<p align="center">
+  Paris, France &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/d-delhaye/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Daviddlhy/Portfolio">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.credly.com/badges/972db8c7-77d9-44b8-a7f9-6a7a6e23cdcb/linked_in_profile">Certification</a>
+</p>
 
 ## About me
 
-I'm a Data Engineering Consultant at **Klee Conseil & Intégration**, based in the Paris region, France. I design and develop data pipelines, with a focus on reliable, maintainable and scalable cloud data platforms.
+I'm a Data Engineering Consultant at **Klee Conseil & Intégration** and a mentor at **OpenClassrooms**.
 
-My background spans data science, business intelligence and analytics engineering. I also mentor aspiring data engineers at **OpenClassrooms**.
+With a background in data science, business intelligence and analytics engineering, I focus on building reliable data pipelines and scalable cloud data platforms.
+
+Outside of data, I enjoy photography, travelling and video editing.
 
 ## Technical focus
 
-| Area | Technologies and practices |
-| --- | --- |
-| Cloud data platforms | Snowflake · Microsoft Azure |
-| Data transformation & modelling | dbt · SQL · Python · PySpark |
-| Data engineering | ETL/ELT · Incremental processing · Medallion architecture · Data quality |
-| DataOps & deployment | Azure DevOps · GitHub Actions · Docker · Git |
-| Analytics & applications | Streamlit · Python |
-| AI & automation | Claude · LLM-assisted development |
+**Cloud & data platforms** — Snowflake · Microsoft Azure · dbt
+
+**Engineering** — Python · SQL · PySpark · ETL/ELT · Data modelling
+
+**DataOps & applications** — Docker · GitHub Actions · Azure DevOps · Streamlit · Claude
 
 ## Selected projects
 
-| Project | Focus |
-| --- | --- |
-| [Snowflake Analytics Engineering](https://github.com/Daviddlhy/snowflake_ada) | Automated data pipeline built with Snowpipe, Streams and Tasks; Bronze/Silver/Gold layers, data quality and role-based access control. |
-| [IRVE Analysis](https://github.com/Daviddlhy/IRVE_ANALYSIS) | Open-data ingestion for electric vehicle charging infrastructure, using Python and Azure Data Lake Storage; Docker and GitHub Actions CI/CD. |
-| [RiftLab AI](https://github.com/Daviddlhy/riftlab-ai) | Personal data engineering and GenAI project exploring League of Legends analytics with the Riot Games API, Azure, Snowflake, dbt and Streamlit. |
-| [Portfolio](https://github.com/Daviddlhy/Portfolio) | Personal website presenting my professional experience, technical skills and projects. |
+- **[Snowflake Analytics Engineering](https://github.com/Daviddlhy/snowflake_ada)** — Automated medallion pipeline with Snowpipe, Streams, Tasks, data quality and RBAC.
+- **[IRVE Analysis](https://github.com/Daviddlhy/IRVE_ANALYSIS)** — Open-data ingestion into Azure Data Lake with Python, Docker and CI/CD.
+- **[RiftLab AI](https://github.com/Daviddlhy/riftlab-ai)** — Exploring data engineering and GenAI through League of Legends analytics.
+- **[Portfolio](https://github.com/Daviddlhy/Portfolio)** — My professional experience, projects and technical background.
 
-## Certifications & continuous learning
+## Learning & certifications
 
-- **[Claude Certified Associate – Foundations](https://www.credly.com/badges/972db8c7-77d9-44b8-a7f9-6a7a6e23cdcb/linked_in_profile)** — Anthropic
-- Currently preparing for SnowPro Core and dbt Analytics Engineering certifications.
-- Exploring the application of generative AI to data engineering workflows.
+**[Claude Certified Associate – Foundations](https://www.credly.com/badges/972db8c7-77d9-44b8-a7f9-6a7a6e23cdcb/linked_in_profile)** · Anthropic
 
-## Beyond data
-
-I enjoy photography, travelling, video editing and gaming.
-
-I use GitHub to share personal projects, document what I learn and explore new approaches to data engineering.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/d-delhaye/)
+Currently preparing for SnowPro Core and dbt Analytics Engineering certifications.
