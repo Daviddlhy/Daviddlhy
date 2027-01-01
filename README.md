@@ -33,9 +33,9 @@ Outside of data, I enjoy photography, travelling and video editing.
 
 ## Selected projects
 
-- **[RiftLab AI](https://github.com/Daviddlhy/riftlab-ai)** — Flagship data engineering project for League of Legends analytics: Riot Games API, Azure Blob Storage, Snowflake and dbt. Streamlit & GenAI planned.
+- **[RiftLab AI](https://github.com/Daviddlhy/riftlab-ai/tree/snowflake)** — Data engineering project for League of Legends analytics. Riot Games API ingestion with Azure Functions and Blob Storage, followed by Snowflake and dbt transformations. Streamlit & GenAI planned.
 - **[Snowflake Analytics Engineering](https://github.com/Daviddlhy/snowflake_ada)** — Automated medallion pipeline with Snowpipe, Streams, Tasks, data quality and RBAC.
-- **[IRVE Analysis](https://github.com/Daviddlhy/IRVE_ANALYSIS)** — Open-data ingestion into Azure Data Lake with Python, Docker and CI/CD. Bronze implemented; Silver and Gold planned.
+- **[IRVE Analysis](https://github.com/Daviddlhy/IRVE_ANALYSIS)** — Open-data ingestion into Azure Data Lake using Python, Docker and CI/CD. Bronze layer implemented; Silver and Gold planned.
 - **[Portfolio](https://github.com/Daviddlhy/Portfolio)** — My professional experience, projects and technical background.
 
 ## Learning & certifications
